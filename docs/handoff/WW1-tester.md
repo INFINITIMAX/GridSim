@@ -1,0 +1,8 @@
+# WW1: tester brief (planner, 25-11-2026)
+
+Write Vitest tests for `/wastewater/` from the spec, not from the implementation: `docs/wastewater/spec.md` (signatures and check values), `wastewater/content.ts`, `docs/handoff/WW1-coder.md`. The coders work in parallel; their files may appear while you write. You run nothing. Report: `docs/handoff/WW1-tester-raport.md`.
+
+Files (only these, under `tests/wastewater/`), in the style of `tests/learn/`:
+- `sims.test.ts` (or one file per simulator): every check value of the spec with its tolerance, values written by hand in the test. The external checks against BSM1 (3341.4, 240, 388.17, thickening factor 1.9554) must be separate, named tests. Edge cases: inflow 0 and 2500 exactly; one tank; UV banks above 3; doTrace has 181 samples, starts at 2/84, auto rejects the disturbance, manual does not, saturation at load 3; `isCorrectOrder` rejects each adjacent swap and wrong lengths.
+- `content.test.ts`: 12 titles, 10 lessons, `n` and `title` consistent; every lesson has 4-8 parts with unique ids; every load and loop `part` exists among the lesson's parts; every `src` is one of W1-W11, calc, assumed, and every W-code used is defined in the Sources table of `docs/wastewater/spec.md` (import with `?raw`); every icon file exists (import `@phosphor-icons/core/assets/regular/*.svg` via `import.meta.glob`, keys only); a load tagged `assumed` only never claims a standard in its basis; lesson 1 loads repeat the same kW as the same tag prefix in the later lessons (P-101 45, B-501 110, P-601 7.5, UV-701 15, CF-901 37).
+- No three.js, no DOM (environment is node). No `node:fs`.

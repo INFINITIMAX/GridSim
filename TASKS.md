@@ -81,3 +81,16 @@ Spec: `docs/learn/pelton/mobil.md`; predări: `docs/handoff/L5-*`. Pagina e live
 | L5-b | `scripts/verify-learn-mobile.mjs` (după spec) | tester | gata; a prins slider-ele de 28 px |
 | L5-c | Review | reviewer | ACCEPTAT 23-10-2026, doar neblocante |
 | L5-d | Rulare desktop + mobil, capturi, aprobarea lui Lucian | planner | desktop și mobil verzi; aștept aprobarea pe telefon real |
+
+## Wastewater plant (din 25-11-2026, branch `wastewater`, local)
+
+Spec: `docs/wastewater/spec.md`; predări: `docs/handoff/WW1-*`.
+
+| # | Task | Cine | Stare |
+|---|---|---|---|
+| WW1-0 | Surse W1-W11, spec, conținut lecțiile 1-10, brief-uri | planner | gata 25-11-2026 |
+| WW1-a | Pagina, kitul, 10 scene | coder A-E | gata 25-11-2026 |
+| WW1-b | Teste | tester | gata: suita completă 666/666 |
+| WW1-c | Review | reviewer | RESPINS pe 1 punct, infirmat din sursă (W2 §84.531); restul aplicat, vezi raportul |
+| WW1-d | Rulare, capturi, aprobarea lui Lucian | planner | APROBAT de Lucian 25-11-2026 („nice, e ok”) |
+| WW2 | Lecția 11 (consumatori, bilanț, monofilară) și lecția 12 (P&ID, PLC/SCADA) | coder F-H, tester, reviewer | gata 25-11-2026: 3 blocante din review reparate, suita 800/800; aștept aprobarea lui Lucian |

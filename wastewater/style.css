@@ -1,0 +1,332 @@
+@import "../learn/style.css";
+
+/* source chips */
+.srcs {
+  display: inline-flex;
+  gap: 4px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+.src {
+  font: 500 10px "JetBrains Mono", monospace;
+  padding: 1px 5px;
+  color: var(--muted);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  cursor: help;
+}
+
+/* hazardous-area box on the Power tab */
+.zone {
+  margin-top: 0;
+}
+.zone .h {
+  display: block;
+  font-size: 13px;
+}
+
+/* power and control rows */
+.partrow.act {
+  border-color: var(--ink);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.partrow .tag {
+  flex: none;
+  width: 84px;
+  padding-top: 2px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.partrow .pw {
+  font-size: 12px;
+  color: var(--ink);
+}
+.crit {
+  display: inline-block;
+  min-width: 18px;
+  margin-left: 6px;
+  padding: 0 4px;
+  font: 500 11px "JetBrains Mono", monospace;
+  text-align: center;
+  text-transform: none;
+  letter-spacing: 0;
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+  cursor: help;
+}
+.crit-A {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.crit-B {
+  background: #fff;
+  border-color: var(--warn);
+}
+.crit-C {
+  color: var(--muted);
+  border-color: var(--line);
+}
+.sum {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+/* lesson 11: table of the plant loads on the Power tab */
+.ptab {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+}
+.ptab th {
+  padding: 0 0 6px 6px;
+  font: 600 11px "Barlow Semi Condensed", sans-serif;
+  letter-spacing: 0.06em;
+  text-align: right;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+.ptab td {
+  padding: 6px 0 6px 6px;
+  font-size: 12px;
+  text-align: right;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+.ptab th:first-child,
+.ptab td:first-child {
+  padding-left: 8px;
+  text-align: left;
+}
+.ptab .tag {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+}
+.ptab .h {
+  font-size: 13px;
+}
+.ptab small {
+  font-size: 11px;
+  color: var(--muted);
+}
+.ptab tfoot td {
+  font-weight: 500;
+  border-top: 1px solid var(--ink);
+  border-bottom: 0;
+}
+.plrow {
+  cursor: pointer;
+}
+.plrow:hover {
+  background: #fff;
+}
+.plrow.sel td:first-child {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+/* lesson 11: breaker buttons, generator start */
+.brk {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin-top: 12px;
+}
+.brk-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 0;
+}
+.brk-btn b {
+  font-size: 14px;
+  font-weight: 500;
+}
+.brk-btn small {
+  font-size: 11px;
+  color: var(--muted);
+}
+.brk-btn[aria-pressed="true"] {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+.brk-btn[aria-pressed="true"] small {
+  color: #cfd6dc;
+}
+
+/* lesson 12: steps of an event */
+.seq {
+  list-style: none;
+  padding: 0;
+  margin-top: 12px;
+}
+.seq li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 7px 10px;
+  font-size: 13px;
+  line-height: 1.35;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.seq li.act {
+  border-color: var(--ink);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+.seq .t {
+  flex: none;
+  width: 46px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.lay {
+  flex: none;
+  min-width: 66px;
+  padding: 1px 5px;
+  font: 600 10.5px "Barlow Semi Condensed", sans-serif;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+}
+.lay-hardwired {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.lay-PLC {
+  color: #fff;
+  background: var(--ink);
+}
+.lay-operator {
+  color: var(--muted);
+  border-color: var(--line);
+}
+
+/* schematics over the scene: segmented control and card */
+.vsw {
+  position: fixed;
+  left: 290px;
+  right: 440px;
+  bottom: 36px;
+  z-index: 4;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+.vsw[hidden],
+#drawing[hidden] {
+  display: none;
+}
+.vsw button {
+  pointer-events: auto;
+  margin-left: -1px;
+  padding: 8px 16px;
+  font: inherit;
+  font-size: 13px;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+.vsw button:first-child {
+  margin-left: 0;
+  border-radius: 6px 0 0 6px;
+}
+.vsw button:last-child {
+  border-radius: 0 6px 6px 0;
+}
+.vsw button.on {
+  position: relative;
+  color: #fff;
+  background: var(--ink);
+  border-color: var(--ink);
+}
+#drawing {
+  position: fixed;
+  left: 290px;
+  right: 440px;
+  top: 96px;
+  bottom: 84px;
+  z-index: 4;
+  overflow: hidden;
+}
+#drawing.big {
+  left: 12px;
+  right: 12px;
+  top: 12px;
+  bottom: 12px;
+  z-index: 10;
+}
+.dwg-view {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+}
+.dwg-inner {
+  width: 100%;
+  height: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  transform-origin: 0 0;
+}
+.dwg-inner svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.dwg-big {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+}
+body.dwg-open .sctl,
+body.dwg-open #callouts,
+body.dwg-open #leaders {
+  display: none;
+}
+@media (max-width: 1099px) {
+  .vsw {
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+  }
+  #drawing {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 52px;
+  }
+  #drawing.big {
+    position: fixed;
+    left: 8px;
+    right: 8px;
+    top: 8px;
+    bottom: 8px;
+  }
+}
+
+/* second trace of the oxygen loop */
+.curve .line2 {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+.curve text.k {
+  fill: var(--accent);
+}
